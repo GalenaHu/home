@@ -1,0 +1,26 @@
+# Local dependencies, build output and caches
+**/node_modules/
+**/dist/
+**/cache/
+**/coverage/
+**/*.tsbuildinfo
+
+# Local configuration and credentials
+**/.env
+**/.env.*
+!**/.env.example
+**/ecosystem.config.js
+/backend/nodemon.json
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Editors and logs
+**/.idea/
+**/.vscode/
+.DS_Store
+**/*.log
+
+# npm package-lock.json is the maintained lockfile
+**/pnpm-lock.yaml
